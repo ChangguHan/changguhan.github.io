@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개발자 장고</title>
+<meta name="description" content="개발자 장고(Developer Jango)가 만든 앱과 웹 서비스">
+<style>
+  :root { --bg:#fafaf7; --card:#fff; --text:#1d1d1b; --muted:#6b6b66; --line:#e6e4dd; --accent:#2f5d50; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151513; --card:#1f1f1c; --text:#efeee9; --muted:#a3a29b; --line:#2e2d29; --accent:#8cc5b2; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; line-height:1.55; }
+  main { max-width:640px; margin:0 auto; padding:48px 20px 32px; }
+  h1 { font-size:28px; margin:0; letter-spacing:-0.02em; }
+  .en { color:var(--muted); font-size:15px; margin:2px 0 0; }
+  h2 { font-size:15px; color:var(--muted); font-weight:600; margin:40px 0 12px; }
+  .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:18px; margin-bottom:12px; color:inherit; text-decoration:none; }
+  .card:hover { border-color:var(--accent); }
+  .card h3 { font-size:17px; margin:0 0 4px; }
+  .card p { margin:0; color:var(--muted); font-size:14px; }
+  .card .url { margin-top:10px; color:var(--accent); font-size:13px; font-weight:600; }
+  .contact a { color:var(--accent); }
+  footer { border-top:1px solid var(--line); margin-top:40px; padding-top:16px; color:var(--muted); font-size:12px; }
+  footer p { margin:2px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개발자 장고</h1>
+  <p class="en">Developer Jango</p>
+
+  <h2>만든 서비스</h2>
+  <a class="card" href="https://aptlevel.com">
+    <h3>부동산 계급도</h3>
+    <p>지역별 아파트 급지를 한눈에 보는 모바일 웹</p>
+    <div class="url">aptlevel.com</div>
+  </a>
+  <a class="card" href="https://myxmasvillage.com">
+    <h3>크리스마스 마을 꾸미기</h3>
+    <p>친구들이 집을 하나씩 채워 주는 크리스마스 마을</p>
+    <div class="url">myxmasvillage.com</div>
+  </a>
+  <a class="card" href="https://changguhan.github.io/swing-sword-site/">
+    <h3>휘둘러 키우는 칼</h3>
+    <p>폰을 휘둘러 칼을 키우는 모바일 게임</p>
+    <div class="url">지원 페이지</div>
+  </a>
+
+  <h2>문의</h2>
+  <p class="contact"><a href="mailto:cottage123@gmail.com">cottage123@gmail.com</a></p>
+
+  <footer>
+    <p>상호 개발자 장고 · 대표 한창구 · 사업자등록번호 867-46-00871</p>
+    <p>충청남도 논산시 부창로100번길 19-3(강산동)</p>
+  </footer>
+</main>
+</body>
+</html>
